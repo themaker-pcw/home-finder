@@ -1,0 +1,14 @@
+{
+  "name": "home-finder",
+  "owner": {
+    "name": "Another_Self"
+  },
+  "description": "AnotherSelf 유튜브 9회에서 만든 급매 찾기 에이전트",
+  "plugins": [
+    {
+      "name": "home-finder",
+      "source": "./",
+      "description": "정한 지역의 아파트 매물에서 평소 호가보다 싸게 나온 매물을 숫자로 찾고, 실거래가 · 거주 후기 · 집값 기사를 근거로 붙여 보고서로 보여 주고 카톡으로 알린다."
+    }
+  ]
+}

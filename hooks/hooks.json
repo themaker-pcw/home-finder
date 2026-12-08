@@ -1,0 +1,60 @@
+{
+  "hooks": {
+    "SubagentStop": [
+      {
+        "matcher": "^home-finder:naver$",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "서브에이전트가 일을 끝내려 한다. 입력의 last_assistant_message(마지막 답)를 보고 아래 조건을 채웠는지 판단한다.\n\n조건:\n파일 위치를 돌려줬거나 못 읽은 이유를 돌려줬다\n\n입력: $ARGUMENTS\n\n채웠거나 마지막 답만으로 판단할 수 없으면 {\"ok\": true}. 못 채운 것이 분명하면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\"}.\n입력의 stop_hook_active가 true인데도 못 채웠으면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\", \"impossible\": true}."
+          }
+        ]
+      },
+      {
+        "matcher": "^home-finder:daangn$",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "서브에이전트가 일을 끝내려 한다. 입력의 last_assistant_message(마지막 답)를 보고 아래 조건을 채웠는지 판단한다.\n\n조건:\n파일 위치를 돌려줬거나 못 읽은 이유를 돌려줬다\n\n입력: $ARGUMENTS\n\n채웠거나 마지막 답만으로 판단할 수 없으면 {\"ok\": true}. 못 채운 것이 분명하면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\"}.\n입력의 stop_hook_active가 true인데도 못 채웠으면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\", \"impossible\": true}."
+          }
+        ]
+      },
+      {
+        "matcher": "^home-finder:hogang$",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "서브에이전트가 일을 끝내려 한다. 입력의 last_assistant_message(마지막 답)를 보고 아래 조건을 채웠는지 판단한다.\n\n조건:\n파일 위치를 돌려줬거나 못 읽은 이유를 돌려줬다\n\n입력: $ARGUMENTS\n\n채웠거나 마지막 답만으로 판단할 수 없으면 {\"ok\": true}. 못 채운 것이 분명하면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\"}.\n입력의 stop_hook_active가 true인데도 못 채웠으면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\", \"impossible\": true}."
+          }
+        ]
+      },
+      {
+        "matcher": "^home-finder:zippum$",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "서브에이전트가 일을 끝내려 한다. 입력의 last_assistant_message(마지막 답)를 보고 아래 조건을 채웠는지 판단한다.\n\n조건:\n파일 위치를 돌려줬거나 못 읽은 이유를 돌려줬다\n\n입력: $ARGUMENTS\n\n채웠거나 마지막 답만으로 판단할 수 없으면 {\"ok\": true}. 못 채운 것이 분명하면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\"}.\n입력의 stop_hook_active가 true인데도 못 채웠으면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\", \"impossible\": true}."
+          }
+        ]
+      },
+      {
+        "matcher": "^home-finder:news$",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "서브에이전트가 일을 끝내려 한다. 입력의 last_assistant_message(마지막 답)를 보고 아래 조건을 채웠는지 판단한다.\n\n조건:\n파일 위치를 돌려줬거나 못 찾은 이유를 돌려줬다\n\n입력: $ARGUMENTS\n\n채웠거나 마지막 답만으로 판단할 수 없으면 {\"ok\": true}. 못 채운 것이 분명하면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\"}.\n입력의 stop_hook_active가 true인데도 못 채웠으면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\", \"impossible\": true}."
+          }
+        ]
+      },
+      {
+        "matcher": "^home-finder:analyze$",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "서브에이전트가 일을 끝내려 한다. 입력의 last_assistant_message(마지막 답)를 보고 아래 조건을 채웠는지 판단한다.\n\n조건:\n카드의 모든 주장에 근거가 붙어 있거나, 달라진 것이 없다고 돌려줬다 · 카드마다 short 가 있다\n\n입력: $ARGUMENTS\n\n채웠거나 마지막 답만으로 판단할 수 없으면 {\"ok\": true}. 못 채운 것이 분명하면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\"}.\n입력의 stop_hook_active가 true인데도 못 채웠으면 {\"ok\": false, \"reason\": \"모자란 것 한 줄\", \"impossible\": true}."
+          }
+        ]
+      }
+    ]
+  }
+}
